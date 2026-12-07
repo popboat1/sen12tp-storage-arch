@@ -1,0 +1,4 @@
+Storage Layer,Point-Lookup (ms),OLAP Multi-Batch Scan (ms),Metadata Update Latency (ms),Storage Size (MB)
+Apache Cassandra (Operational AP),14.84,184.04 (25k rows),11.03,N/A (SSTable)
+MinIO + Delta Lake (Z-Ordered),36.12,44.13 (231.9k rows),246.93,13.05
+Baseline: Raw Multi-Batch Parquet,216.93,251.38 (231.9k rows),2621.85,9.46
